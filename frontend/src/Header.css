@@ -1,0 +1,24 @@
+.header-container{
+      width: 100%;
+      background-color: #000000;
+      color: aliceblue;
+      height: 80px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-bottom: 2% ;
+}
+
+.manu{
+    display: flex;
+    gap: 20%;
+}
+
+.icon{
+    display: flex;
+    gap:20%;
+}
+.scroll-container{
+   background-color: gold;
+   height: auto;
+}
